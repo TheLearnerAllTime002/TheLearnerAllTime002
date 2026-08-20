@@ -1,166 +1,136 @@
-# 👋 Hi, I'm Arjun Mitra
-
-### AI/ML Engineer in Progress · Software Developer · ECE Undergraduate
-
-I'm an **Electronics & Communication Engineering undergraduate** passionate about **Artificial Intelligence, Machine Learning, software development, and backend engineering**.
-
-I enjoy building practical, AI-powered solutions and exploring the intersection of **intelligent systems, software engineering, and cloud technologies**.
-
-Currently, I'm focused on strengthening my engineering fundamentals, building impactful projects, and continuously learning emerging technologies.
-
----
-
-## 🚀 What I'm Working On
-
-- 🤖 Artificial Intelligence & Machine Learning
-- 🧠 Deep Learning, Computer Vision & Reinforcement Learning
-- ⚙️ Backend Development & REST APIs
-- ☁️ Cloud Computing & scalable applications
-- 🧩 Data Structures & Algorithms
-- 🌐 Open Source & Developer Communities
-
----
-
-## 🧠 Tech Stack
-
-### Languages
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-### AI / Machine Learning
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
-
-### Backend & Web
-
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-
-### Cloud & Databases
-
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
-
----
-
-## 🔥 Featured Projects
-
-### 🐦 Flappy Bird AI — Deep Q-Network
-
-An autonomous game-playing agent trained using **Deep Reinforcement Learning**.
-
-**Tech:** Python · PyTorch · DQN · Experience Replay · Target Networks · Pygame
-
----
-
-### 👁️ Digital Face Recognition Attendance System
-
-An AI-powered attendance system using real-time facial recognition with backend and database integration.
-
-**Tech:** Python · OpenCV · Flask · SQLite
-
----
-
-### 🧠 MediGPT — AI Medical Assistant
-
-An NLP-based AI assistant designed with a Flask backend, REST APIs, and vector database integration.
-
-**Tech:** Python · NLP · Flask · REST APIs · Pinecone
-
----
-
-### ⚡ PIML — PMSM Stator Winding Temperature Prediction
-
-A **Physics-Informed Machine Learning** project focused on predicting PMSM stator winding temperature by combining physical knowledge with data-driven modelling.
-
-**Tech:** Python · Machine Learning · Data Analysis · Physics-Informed ML
-
----
-
-## 📊 GitHub Analytics
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Arjun%20mitra&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" width="100%"/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TheLearnerAllTime002&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheLearnerAllTime002&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+  <a href="https://komarev.com/ghpvc/?username=TheLearnerAllTime002">
+    <img src="https://komarev.com/ghpvc/?username=TheLearnerAllTime002&label=Profile%20views&color=00FFFF&style=flat-square" alt="TheLearnerAllTime002's profile views" />
+  </a>
+</p>
+
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+- Electronics & Communication Engineering undergraduate
+- Aspiring AI/ML Engineer and Software Developer
+- Interested in Artificial Intelligence and Machine Learning
+- Exploring Deep Learning, Computer Vision, and Reinforcement Learning
+- Building practical AI-powered applications
+- Interested in Backend Development and REST APIs
+- Exploring Cloud Computing and scalable systems
+- Passionate about Open Source and Developer Communities
+- Currently strengthening DSA, OOP, DBMS, and software engineering fundamentals
+- Always learning, experimenting, and building new things
+
+
+## 🧠 My Focus Areas
+- Artificial Intelligence & Machine Learning
+- Deep Learning
+- Computer Vision
+- Reinforcement Learning
+- Generative AI & NLP
+- Backend Development & REST APIs
+- Cloud Computing
+- Data Structures & Algorithms
+- Software Engineering
+- Open Source Development
+
+
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://github.com/TheLearnerAllTime002">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=TheLearnerAllTime002&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="TheLearnerAllTime002's GitHub Stats" />
+  </a>
+  <img src="https://streak-stats.demolab.com/?user=TheLearnerAllTime002&theme=radical&hide_border=true&cache_seconds=86400" alt="TheLearnerAllTime002's GitHub Streak" width="49%" />
+</p>
+<p align="center">
+  <img src="https://trophy.ryglcloud.net/?username=TheLearnerAllTime002&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Arjun mitra's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=TheLearnerAllTime002&theme=radical&radius=10" alt="TheLearnerAllTime002's Activity Graph" />
+</p>
+
+
+## 🛠️ Languages & Tools
+
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />
+
+</p>
+
+<h3 align="center">Frontend</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" />&nbsp;
+  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="40" />
+
+</p>
+
+<h3 align="center">Backend</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/palletsprojects_flask/palletsprojects_flask-ar21.svg" alt="Flask" width="40" />
+
+</p>
+
+<h3 align="center">Database</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="40" />
+
+</p>
+
+<h3 align="center">DevOps & Cloud</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="40" />
+
+</p>
+
+<h3 align="center">Tools</h3>
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="40" />
+
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=TheLearnerAllTime002&theme=tokyonight&hide_border=true"/>
+  <a href="https://github.com/TheLearnerAllTime002">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=TheLearnerAllTime002&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
+  </a>
 </p>
 
----
+![Top language](https://stats.pphat.top/languages?username=TheLearnerAllTime002)
+<br/>
 
-## 🏆 Achievements
-
-- 🥇 **1st Place** — Pi Day Technical Report Writing Competition, 2026
-- 🥈 **1st Runner-Up** — IEEE Kolkata Section Xcellence Competition, 2025
-- ☁️ **Google Cloud Arcade Champion**, 2025
-- 🎓 **Google Student Ambassador**, 2026
-- ⚡ **Chairperson — IEEE Student Branch & IEEE IES Student Branch Chapter**
-- 🤖 **GenAI & MLOps Lead — GDG on Campus**
-
----
-
-## 🌐 Connect With Me
-
-<p align="left">
-
-<a href="https://github.com/TheLearnerAllTime002">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/arjun-mitra-2761a9260">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:arjunmitra003@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://instagram.com/thelearneralltime">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-## 💭 Philosophy
-
-> **Build things that matter. Understand how they work. Keep improving.**
-
+## 🔗 Connect with Me
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=TheLearnerAllTime002&style=for-the-badge&color=blue"/>
+  <a href="https://www.linkedin.com/in/arjun-mitra-2761a9260/">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
+  </a>&nbsp;
+  <a href="https://wa.me/918777684358">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WhatsApp.svg" alt="WhatsApp" width="40" />
+  </a>&nbsp;
+  <a href="mailto:arjunmitra003@gmail.com">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
+  </a>
 </p>
 
 <p align="center">
-  <i>Thanks for visiting my profile.</i>
+  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
 </p>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="Bottom Line" width="100%" />
+</div>
+

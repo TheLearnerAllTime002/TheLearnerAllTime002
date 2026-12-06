@@ -11,6 +11,7 @@ jobs:
   generate-space-shooter:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - uses: czl9707/gh-space-shooter@main
         with:
           username: TheLearnerAllTime002

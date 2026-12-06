@@ -1,0 +1,27 @@
+<svg width="1200" height="230" viewBox="0 0 1200 230" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="venomGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#3b1d7a" />
+      <stop offset="100%" stop-color="#a371f7" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  
+  <path d="M0,0 L1200,0 L1200,155 C1060,225 940,115 790,175 C640,235 510,120 350,180 C200,235 90,145 0,185 Z" fill="url(#venomGrad)" />
+  <path d="M0,0 L1200,0 L1200,135 C1040,200 910,95 760,155 C610,215 480,105 320,160 C175,210 75,130 0,165 Z" fill="url(#venomGrad)" opacity="0.55" />
+
+  
+  <text x="50%" y="43%" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-family="&#39;Segoe UI&#39;, Ubuntu, &#39;Fira Code&#39;, sans-serif" font-size="58" font-weight="800" letter-spacing="2" filter="url(#glow)">
+    Arjun Mitra
+  </text>
+
+  
+  <text x="50%" y="66%" dominant-baseline="middle" text-anchor="middle" fill="#E2D9F3" font-family="&#39;Fira Code&#39;, monospace, sans-serif" font-size="18" font-weight="500" letter-spacing="1.5">
+    AI/ML • Full-Stack &amp; Backend Engineer • ECE Undergrad
+  </text>
+</svg>

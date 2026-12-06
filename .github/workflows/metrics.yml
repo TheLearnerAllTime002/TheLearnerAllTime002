@@ -15,4 +15,4 @@ jobs:
         with:
           username: TheLearnerAllTime002
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          output-path: dist/space-shooter.gif
+          output-path: space-shooter.gif
